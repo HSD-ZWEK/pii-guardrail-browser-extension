@@ -47,6 +47,18 @@ describe('settings storage', () => {
     });
   });
 
+  test('turns on a group added by a later release for settings stored before it', async () => {
+    const { Health: _added, ...storedBeforeHealth } = DEFAULT_SETTINGS.groupsEnabled;
+    (chrome.storage.local.get as jest.Mock).mockResolvedValueOnce({
+      pg_settings: { ...DEFAULT_SETTINGS, groupsEnabled: { ...storedBeforeHealth, Identity: false } },
+    });
+
+    const settings = await loadSettings();
+
+    expect(settings.groupsEnabled.Health).toBe(true);
+    expect(settings.groupsEnabled.Identity).toBe(false);
+  });
+
   test('normalizes invalid stored NER provider modes to the default', async () => {
     (chrome.storage.local.get as jest.Mock).mockResolvedValueOnce({
       pg_settings: { ...DEFAULT_SETTINGS, nerProvider: 'banana' },

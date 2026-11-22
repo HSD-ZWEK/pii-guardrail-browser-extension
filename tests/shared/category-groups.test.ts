@@ -28,6 +28,7 @@ const ENTITY_TO_EXPECTED_GROUP: [EntityType, string][] = [
   ['IP_ADDRESS', 'Network'],
   ['LOCATION', 'Location'],
   ['PASSWORD', 'Password'],
+  ['HEALTH', 'Health'],
   ['ORGANIZATION', 'Organization'],
   ['URL', 'Low-signal'],
   ['DATE', 'Low-signal'],
@@ -117,8 +118,8 @@ describe('GROUP_DEFAULT_ON', () => {
 // --- GROUP_NAMES completeness ---
 
 describe('GROUP_NAMES', () => {
-  test('has exactly 8 groups', () => {
-    expect(GROUP_NAMES).toHaveLength(8);
+  test('has exactly 9 groups', () => {
+    expect(GROUP_NAMES).toHaveLength(9);
   });
 
   test('every group appears in GROUP_MEMBERS', () => {

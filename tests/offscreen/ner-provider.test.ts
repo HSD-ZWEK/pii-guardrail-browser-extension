@@ -582,7 +582,7 @@ describe('transformers NER provider', () => {
       ['PAYMENT_CARD', 'CREDIT_CARD'],
       ['IP_ADDRESS', 'IP_ADDRESS'],
       ['DATE_OF_BIRTH', 'DATE'],
-      ['HEALTH_DATA', 'MISC'],
+      ['HEALTH_DATA', 'HEALTH'],
       ['POLITICAL_OPINION', 'MISC'],
       ['VEHICLE_IDENTIFIER', 'MISC'],
     ] as const;
@@ -702,8 +702,8 @@ describe('transformers NER provider', () => {
       expect.objectContaining({ entity_type: 'PERSON', text: 'Ada', score: 0.8 }),
       expect.objectContaining({ entity_type: 'ORGANIZATION', text: 'Acme', score: 0.81 }),
       expect.objectContaining({ entity_type: 'LOCATION', text: 'Berlin', score: 0.82 }),
-      expect.objectContaining({ entity_type: 'MISC', text: 'X123', score: 0.94 }),
-      expect.objectContaining({ entity_type: 'MISC', text: 'X123', score: 0.95 }),
+      expect.objectContaining({ entity_type: 'HEALTH', text: 'X123', score: 0.94 }),
+      expect.objectContaining({ entity_type: 'HEALTH', text: 'X123', score: 0.95 }),
     ]);
     expect(spans).not.toEqual(
       expect.arrayContaining([expect.objectContaining({ text: 'works' })])
@@ -730,7 +730,7 @@ describe('transformers NER provider', () => {
 
     expect(applyNerThresholdPolicy(spans, 'bardsai')).toEqual([
       expect.objectContaining({ entity_type: 'EMAIL', text: 'john@example.com', score: 0.99 }),
-      expect.objectContaining({ entity_type: 'MISC', text: 'asthma', score: 0.72 }),
+      expect.objectContaining({ entity_type: 'HEALTH', text: 'asthma', score: 0.72 }),
     ]);
   });
 
@@ -806,7 +806,7 @@ describe('production transformer NER provider', () => {
     const classifier = jest.fn().mockResolvedValue([
       // PERSON threshold 0.55 — Ada Smith passes at 0.6.
       { entity_group: 'PERSON_NAME', score: 0.6, word: 'Ada Smith', start: 0, end: 9 },
-      // BardsAI MISC threshold 0.7 — weak health-data guess drops.
+      // BardsAI HEALTH threshold 0.7 — weak health-data guess drops.
       { entity_group: 'HEALTH_DATA', score: 0.69, word: 'X123', start: 35, end: 39 },
     ]);
     const pipeline = jest.fn().mockResolvedValue(classifier);

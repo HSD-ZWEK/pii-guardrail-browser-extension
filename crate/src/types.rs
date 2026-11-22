@@ -19,6 +19,7 @@ pub enum EntityType {
     Password,
     BankAccount,
     StudentId,
+    Health,
     Date,
     Misc,
 }
@@ -41,6 +42,7 @@ impl EntityType {
             EntityType::Password => "PASSWORD",
             EntityType::BankAccount => "BANK_ACCOUNT",
             EntityType::StudentId => "STUDENT_ID",
+            EntityType::Health => "HEALTH",
             EntityType::Date => "DATE",
             EntityType::Misc => "MISC",
         }
@@ -178,6 +180,7 @@ mod tests {
         EntityType::Password,
         EntityType::BankAccount,
         EntityType::StudentId,
+        EntityType::Health,
         EntityType::Date,
         EntityType::Misc,
     ];
@@ -199,6 +202,7 @@ mod tests {
             ("\"PASSWORD\"", EntityType::Password),
             ("\"BANK_ACCOUNT\"", EntityType::BankAccount),
             ("\"STUDENT_ID\"", EntityType::StudentId),
+            ("\"HEALTH\"", EntityType::Health),
         ];
 
         for (json, expected) in cases {

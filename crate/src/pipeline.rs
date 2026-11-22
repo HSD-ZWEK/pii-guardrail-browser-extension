@@ -124,7 +124,7 @@ fn ner_min_confidence(entity_type: crate::types::EntityType) -> f64 {
         // Keep Rust's authoritative cap permissive enough for model-specific
         // TS threshold profiles. AI4Privacy still filters MISC at 0.90 before
         // this boundary; BardsAI maps explicit sensitive labels to MISC at 0.70.
-        crate::types::EntityType::Misc => 0.70,
+        crate::types::EntityType::Misc | crate::types::EntityType::Health => 0.70,
     }
 }
 

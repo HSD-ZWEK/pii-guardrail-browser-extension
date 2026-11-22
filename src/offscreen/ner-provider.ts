@@ -203,6 +203,7 @@ export const NER_THRESHOLD_BY_ENTITY_TYPE: Readonly<Record<EntityType, number>> 
   PASSWORD: 0.60,
   BANK_ACCOUNT: 0.50,
   STUDENT_ID: 0.80,
+  HEALTH: 0.90,
   // Structured types also covered by regex/checksum recognizers, which take
   // precedence on overlap. NER acts as a backup for obfuscated formats.
   EMAIL: 0.80,
@@ -227,6 +228,7 @@ const BARDSAI_NER_THRESHOLD_BY_ENTITY_TYPE: Readonly<Record<EntityType, number>>
   PASSWORD: 0.60,
   BANK_ACCOUNT: 0.50,
   STUDENT_ID: 0.80,
+  HEALTH: 0.70,
   EMAIL: 0.80,
   PHONE: 0.80,
   CREDIT_CARD: 0.80,
@@ -366,7 +368,7 @@ const BARDSAI_LABEL_MAP: Readonly<Record<string, EntityType>> = {
   ETHNIC_ORIGIN: 'MISC',
   FINANCIAL_AMOUNT: 'MISC',
   GEO_LOCATION: 'LOCATION',
-  HEALTH_DATA: 'MISC',
+  HEALTH_DATA: 'HEALTH',
   IDENTIFYING_LINK: 'URL',
   IP_ADDRESS: 'IP_ADDRESS',
   LOCATION: 'LOCATION',

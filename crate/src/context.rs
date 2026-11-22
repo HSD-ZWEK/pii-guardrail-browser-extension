@@ -80,6 +80,11 @@ const STUDENT_ID_KEYWORDS: &[&str] = &[
     "matrikelnummer", "matrikelnummern", "matrikel", "matr", "student", "studierende",
 ];
 
+const HEALTH_KEYWORDS: &[&str] = &[
+    "diagnose", "diagnosis", "attest", "krank", "erkrankung", "erkrankt", "befund", "therapie",
+    "health", "medical", "illness", "nachteilsausgleich",
+];
+
 const DATE_KEYWORDS: &[&str] = &[
     "born", "birthday", "dob", "date", "birth", "issued", "expires", "expiry",
 ];
@@ -100,6 +105,7 @@ fn keywords_for(entity_type: EntityType) -> &'static [&'static str] {
         EntityType::Iban => IBAN_KEYWORDS,
         EntityType::BankAccount => BANK_ACCOUNT_KEYWORDS,
         EntityType::StudentId => STUDENT_ID_KEYWORDS,
+        EntityType::Health => HEALTH_KEYWORDS,
         EntityType::Date => DATE_KEYWORDS,
         EntityType::IpAddress => &[],
         EntityType::Organization => &[],

@@ -8,6 +8,7 @@ export const GROUP_NAMES: readonly GroupName[] = [
   'Location',
   'Password',
   'Organization',
+  'Health',
   'Low-signal',
 ];
 
@@ -19,6 +20,7 @@ export const GROUP_MEMBERS: Readonly<Record<GroupName, readonly EntityType[]>> =
   Location: ['LOCATION'],
   Password: ['PASSWORD'],
   Organization: ['ORGANIZATION'],
+  Health: ['HEALTH'],
   'Low-signal': ['URL', 'DATE', 'MISC'],
 };
 
@@ -30,6 +32,7 @@ export const GROUP_DEFAULT_ON: Readonly<Record<GroupName, boolean>> = {
   Location: true,
   Password: true,
   Organization: true,
+  Health: true,
   'Low-signal': false,
 };
 

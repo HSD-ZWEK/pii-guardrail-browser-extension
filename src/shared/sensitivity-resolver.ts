@@ -27,6 +27,7 @@ export const CATEGORY_THRESHOLDS: Record<EntityType, CategoryThreshold> = {
   ORGANIZATION: { baseline: 0.50, delta: 0.20 },
   URL:          { baseline: 0.50, delta: 0.30 }, // loose — shifts a lot
   DATE:         { baseline: 0.40, delta: 0.30 }, // loose — shifts a lot
+  HEALTH:       { baseline: 0.50, delta: 0.20 },
   MISC:         { baseline: 0.50, delta: 0.20 },
 };
 

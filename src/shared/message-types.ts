@@ -6,6 +6,7 @@ export type GroupName =
   | 'Location'
   | 'Password'
   | 'Organization'
+  | 'Health'
   | 'Low-signal';
 
 /** Entity types matching the Rust WASM module's EntityType enum. */
@@ -25,6 +26,7 @@ export type EntityType =
   | 'PASSWORD'
   | 'BANK_ACCOUNT'
   | 'STUDENT_ID'
+  | 'HEALTH'
   | 'DATE'
   | 'MISC';
 
@@ -44,6 +46,7 @@ export const ENTITY_TYPES: readonly EntityType[] = [
   'PASSWORD',
   'BANK_ACCOUNT',
   'STUDENT_ID',
+  'HEALTH',
   'DATE',
   'MISC',
 ];

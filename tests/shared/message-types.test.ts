@@ -28,6 +28,7 @@ describe('EntityType contract', () => {
       'PASSWORD',
       'BANK_ACCOUNT',
       'STUDENT_ID',
+      'HEALTH',
       'DATE',
       'MISC',
     ];

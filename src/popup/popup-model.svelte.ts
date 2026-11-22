@@ -140,6 +140,7 @@ const CATEGORY_DESCRIPTIONS: Record<GroupName, string> = {
   Location: 'Places and regions',
   Password: 'Secrets and keys',
   Organization: 'Companies and orgs',
+  Health: 'Diagnoses, medical data',
   'Low-signal': 'URLs, dates, misc',
 };
 
