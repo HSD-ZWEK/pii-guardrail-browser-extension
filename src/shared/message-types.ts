@@ -24,6 +24,7 @@ export type EntityType =
   | 'USERNAME'
   | 'PASSWORD'
   | 'BANK_ACCOUNT'
+  | 'STUDENT_ID'
   | 'DATE'
   | 'MISC';
 
@@ -42,6 +43,7 @@ export const ENTITY_TYPES: readonly EntityType[] = [
   'USERNAME',
   'PASSWORD',
   'BANK_ACCOUNT',
+  'STUDENT_ID',
   'DATE',
   'MISC',
 ];

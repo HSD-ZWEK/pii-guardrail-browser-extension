@@ -4,6 +4,7 @@ mod merger;
 mod ner;
 mod pipeline;
 mod regex_recognizers;
+mod student_id;
 mod tokenizer;
 pub mod types;
 

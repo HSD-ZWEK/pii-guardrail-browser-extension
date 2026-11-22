@@ -50,9 +50,11 @@ describe('groupForEntity', () => {
 // --- Group → entity types + default state ---
 
 describe('GROUP_MEMBERS', () => {
-  test('Identity contains PERSON and USERNAME', () => {
-    expect(GROUP_MEMBERS['Identity']).toEqual(expect.arrayContaining(['PERSON', 'USERNAME']));
-    expect(GROUP_MEMBERS['Identity']).toHaveLength(2);
+  test('Identity contains PERSON, USERNAME and STUDENT_ID', () => {
+    expect(GROUP_MEMBERS['Identity']).toEqual(
+      expect.arrayContaining(['PERSON', 'USERNAME', 'STUDENT_ID']),
+    );
+    expect(GROUP_MEMBERS['Identity']).toHaveLength(3);
   });
 
   test('Contact contains EMAIL, PHONE, ADDRESS', () => {

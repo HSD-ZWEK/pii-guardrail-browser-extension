@@ -4,6 +4,10 @@ All notable public changes to Privacy Guardrail will be documented in this file.
 
 The project follows public beta release notes for `0.x` versions.
 
+## [Unreleased]
+
+- New category **Student ID** (`STUDENT_ID`) for German *Matrikelnummern*, in the Identity group. A six- or seven-digit number is detected when a cue word such as "Matrikelnummer", "Matr.-Nr." or "Student ID" stands right before it, in a list after such a cue, or in a table column headed by one. That covers grade lists pasted from a spreadsheet or an LMS export. Numbers without a cue are left alone, so points, order numbers and phone extensions are not flagged.
+
 ## [0.5.2] - Public Beta
 
 - The review pop-up now lists a value once when it appears several times in the same paste, marked with how many times it occurs. Previously each occurrence had its own row and you had to make the same decision for each one. Ticking, retyping or dismissing that row now applies to every occurrence, and the counts at the top of the review count rows, not occurrences. Only exact matches of the same type are grouped; spellings that differ in case or by a typo still get their own rows.

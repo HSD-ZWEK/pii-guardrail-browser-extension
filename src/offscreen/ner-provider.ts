@@ -202,6 +202,7 @@ export const NER_THRESHOLD_BY_ENTITY_TYPE: Readonly<Record<EntityType, number>> 
   USERNAME: 0.60,
   PASSWORD: 0.60,
   BANK_ACCOUNT: 0.50,
+  STUDENT_ID: 0.80,
   // Structured types also covered by regex/checksum recognizers, which take
   // precedence on overlap. NER acts as a backup for obfuscated formats.
   EMAIL: 0.80,
@@ -225,6 +226,7 @@ const BARDSAI_NER_THRESHOLD_BY_ENTITY_TYPE: Readonly<Record<EntityType, number>>
   USERNAME: 0.60,
   PASSWORD: 0.60,
   BANK_ACCOUNT: 0.50,
+  STUDENT_ID: 0.80,
   EMAIL: 0.80,
   PHONE: 0.80,
   CREDIT_CARD: 0.80,

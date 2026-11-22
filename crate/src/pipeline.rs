@@ -119,6 +119,7 @@ fn ner_min_confidence(entity_type: crate::types::EntityType) -> f64 {
         | crate::types::EntityType::Ssn
         | crate::types::EntityType::Iban
         | crate::types::EntityType::IpAddress
+        | crate::types::EntityType::StudentId
         | crate::types::EntityType::Date => 0.80,
         // Keep Rust's authoritative cap permissive enough for model-specific
         // TS threshold profiles. AI4Privacy still filters MISC at 0.90 before
@@ -725,5 +726,23 @@ mod tests {
         );
         assert_detects("German", text, EntityType::IpAddress, "10.0.0.5");
         assert_detects("German", text, EntityType::Date, "15.01.1990");
+    }
+
+    #[test]
+    fn test_student_ids_in_a_support_mail_and_a_grade_table() {
+        let text = "Hallo, ich komme nicht in den Kurs.\nErika Beispiel\nMatrikelnummer: 1012345\nTel. 0211 4351-1234\n\nName;Matrikelnummer;Punkte;Datum\nErika;1012345;45;15.01.2026\nMax;812345;38;15.01.2026\n";
+        let result = detect(text, &default_config());
+
+        let mut ids: Vec<&str> = result
+            .iter()
+            .filter(|s| s.entity_type == EntityType::StudentId)
+            .map(|s| s.text.as_str())
+            .collect();
+        ids.sort();
+        assert_eq!(ids, vec!["1012345", "1012345", "812345"]);
+        assert_detects("German", text, EntityType::Phone, "0211 4351-1234");
+        assert!(!result
+            .iter()
+            .any(|s| s.entity_type == EntityType::StudentId && s.text.len() < 6));
     }
 }

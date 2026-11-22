@@ -1,6 +1,7 @@
 use regex::Regex;
 use std::sync::LazyLock;
 
+use crate::student_id::detect_student_ids;
 use crate::types::{DetectionSource, EntityType, PiiSpan};
 
 /// A compiled regex recognizer for a specific PII type.
@@ -127,6 +128,7 @@ pub fn detect_regex(text: &str) -> Vec<PiiSpan> {
         }
     }
 
+    spans.extend(detect_student_ids(text));
     spans
 }
 

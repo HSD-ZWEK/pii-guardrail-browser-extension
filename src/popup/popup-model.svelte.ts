@@ -133,7 +133,7 @@ export const tabs: TabDefinition[] = [
 ];
 
 const CATEGORY_DESCRIPTIONS: Record<GroupName, string> = {
-  Identity: 'Names, usernames',
+  Identity: 'Names, usernames, student IDs',
   Contact: 'Email, phone, address',
   Financial: 'Cards, IBAN, accounts',
   Network: 'IP addresses',

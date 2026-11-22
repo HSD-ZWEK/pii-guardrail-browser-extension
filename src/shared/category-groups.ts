@@ -12,7 +12,7 @@ export const GROUP_NAMES: readonly GroupName[] = [
 ];
 
 export const GROUP_MEMBERS: Readonly<Record<GroupName, readonly EntityType[]>> = {
-  Identity: ['PERSON', 'USERNAME'],
+  Identity: ['PERSON', 'USERNAME', 'STUDENT_ID'],
   Contact: ['EMAIL', 'PHONE', 'ADDRESS'],
   Financial: ['CREDIT_CARD', 'IBAN', 'BANK_ACCOUNT', 'SSN'],
   Network: ['IP_ADDRESS'],
