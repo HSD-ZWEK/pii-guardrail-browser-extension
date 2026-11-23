@@ -5,6 +5,7 @@ import { join } from 'node:path';
 
 import { ChatGptAdapter } from '../../src/content/site-adapters/chatgpt-adapter';
 import { ClaudeAdapter } from '../../src/content/site-adapters/claude-adapter';
+import { KiConnectAdapter } from '../../src/content/site-adapters/kiconnect-adapter';
 import { GeminiAdapter } from '../../src/content/site-adapters/gemini-adapter';
 import type { SiteAdapter } from '../../src/content/site-adapters/adapter-interface';
 import { readTranscriptText } from '../../src/content/transcript-scan';
@@ -48,6 +49,12 @@ const FIXTURES: Array<{
     file: 'gemini.html',
     adapter: () => new GeminiAdapter(),
     composer: '.ql-editor',
+  },
+  {
+    name: 'KI:connect.nrw',
+    file: 'kiconnect.html',
+    adapter: () => new KiConnectAdapter(),
+    composer: 'form textarea',
   },
 ];
 

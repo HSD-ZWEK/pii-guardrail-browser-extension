@@ -11,6 +11,7 @@ import type { SiteAdapter } from './site-adapters/adapter-interface';
 import { ChatGptAdapter } from './site-adapters/chatgpt-adapter';
 import { ClaudeAdapter } from './site-adapters/claude-adapter';
 import { GeminiAdapter } from './site-adapters/gemini-adapter';
+import { KiConnectAdapter } from './site-adapters/kiconnect-adapter';
 import { GenericAdapter } from './site-adapters/generic-adapter';
 import { PasteInterceptor, type ComposerMatch } from './paste-interceptor';
 import { sendRuntimeMessageBestEffort } from './runtime-messaging';
@@ -100,6 +101,9 @@ function selectAdapter(): SiteAdapter {
   }
   if (host.includes('gemini.google.com')) {
     return new GeminiAdapter();
+  }
+  if (host === 'chat.kiconnect.nrw') {
+    return new KiConnectAdapter();
   }
   return new GenericAdapter();
 }

@@ -1,0 +1,39 @@
+<div id="app" data-v-app="">
+  <div class="relative flex h-dvh grow flex-col bg-white">
+    <div class="grow overflow-y-auto px-4 pb-10">
+      <div class="mx-auto flex w-full max-w-200 min-w-0 flex-col mt-4">
+        <article class="flex min-w-0 flex-col gap-1">
+          <div class="flex w-full min-w-0 flex-col items-end gap-4 pl-9">
+            <div class="group flex w-full flex-col gap-2 mb-3">
+              <div class="whitespace-preline break-anywhere bg-chat-bubble relative min-h-10 w-full min-w-0">
+                <div class="break-anywhere whitespace-pre-wrap">A synthetic question.</div>
+              </div>
+              <div class="flex justify-end" chat-role="user">
+                <div class="flex gap-x-1"><button aria-label="Kopieren"></button></div>
+              </div>
+            </div>
+          </div>
+        </article>
+        <!-- assistant turn -->
+        <article class="flex min-w-0 flex-col gap-1">
+          <svg width="24" height="24" viewBox="0 0 24 24"></svg>
+          <div class="flex w-full min-w-0 flex-col items-end gap-4 pr-9">
+            <div class="whitespace-preline break-anywhere group relative mb-10 min-h-10">
+              <div class="max-w-none min-w-0 whitespace-normal">
+                <div class="text-sm chat-markdown break-anywhere max-w-full min-w-0">
+                  <p>A synthetic reply mentioning [PERSON_1].</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+    <!-- composer -->
+    <form class="flex flex-col rounded-3xl border-2">
+      <div class="grid pl-6">
+        <textarea rows="1" placeholder="Frag KIconnect..."></textarea>
+      </div>
+    </form>
+  </div>
+</div>
