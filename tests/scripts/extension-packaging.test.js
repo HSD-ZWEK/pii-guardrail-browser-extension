@@ -155,6 +155,7 @@ describe('extension NER asset packaging', () => {
       'https://claude.ai/*',
       'https://gemini.google.com/*',
       'https://chat.kiconnect.nrw/*',
+      'https://copilot.cloud.microsoft/*',
     ];
 
     expect(manifest.web_accessible_resources).toEqual(
@@ -176,6 +177,7 @@ describe('extension NER asset packaging', () => {
       'https://claude.ai/*',
       'https://gemini.google.com/*',
       'https://chat.kiconnect.nrw/*',
+      'https://copilot.cloud.microsoft/*',
     ];
     const isolatedScript = manifest.content_scripts.find((entry) =>
       entry.js.includes('content/content-script.js')

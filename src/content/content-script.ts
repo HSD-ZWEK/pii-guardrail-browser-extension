@@ -12,6 +12,7 @@ import { ChatGptAdapter } from './site-adapters/chatgpt-adapter';
 import { ClaudeAdapter } from './site-adapters/claude-adapter';
 import { GeminiAdapter } from './site-adapters/gemini-adapter';
 import { KiConnectAdapter } from './site-adapters/kiconnect-adapter';
+import { CopilotAdapter } from './site-adapters/copilot-adapter';
 import { GenericAdapter } from './site-adapters/generic-adapter';
 import { PasteInterceptor, type ComposerMatch } from './paste-interceptor';
 import { sendRuntimeMessageBestEffort } from './runtime-messaging';
@@ -104,6 +105,9 @@ function selectAdapter(): SiteAdapter {
   }
   if (host === 'chat.kiconnect.nrw') {
     return new KiConnectAdapter();
+  }
+  if (host === 'copilot.cloud.microsoft') {
+    return new CopilotAdapter();
   }
   return new GenericAdapter();
 }

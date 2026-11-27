@@ -6,6 +6,7 @@ import { join } from 'node:path';
 import { ChatGptAdapter } from '../../src/content/site-adapters/chatgpt-adapter';
 import { ClaudeAdapter } from '../../src/content/site-adapters/claude-adapter';
 import { KiConnectAdapter } from '../../src/content/site-adapters/kiconnect-adapter';
+import { CopilotAdapter } from '../../src/content/site-adapters/copilot-adapter';
 import { GeminiAdapter } from '../../src/content/site-adapters/gemini-adapter';
 import type { SiteAdapter } from '../../src/content/site-adapters/adapter-interface';
 import { readTranscriptText } from '../../src/content/transcript-scan';
@@ -55,6 +56,12 @@ const FIXTURES: Array<{
     file: 'kiconnect.html',
     adapter: () => new KiConnectAdapter(),
     composer: 'form textarea',
+  },
+  {
+    name: 'Microsoft 365 Copilot',
+    file: 'copilot.html',
+    adapter: () => new CopilotAdapter(),
+    composer: '#m365-chat-editor-target-element',
   },
 ];
 

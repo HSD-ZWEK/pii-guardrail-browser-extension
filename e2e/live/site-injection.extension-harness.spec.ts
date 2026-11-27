@@ -9,6 +9,7 @@ import { ExtensionHarness } from './harness';
 const SITES = [
   { host: 'chatgpt.com', url: 'https://chatgpt.com/', fixture: 'chatgpt-classic.html' },
   { host: 'chat.kiconnect.nrw', url: 'https://chat.kiconnect.nrw/app', fixture: 'kiconnect.html' },
+  { host: 'copilot.cloud.microsoft', url: 'https://copilot.cloud.microsoft/chat', fixture: 'copilot.html' },
 ];
 
 const SAMPLE = 'Matrikelnummer 1012345, Erika Mustermann, erika@example.org';

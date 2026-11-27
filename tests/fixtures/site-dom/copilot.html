@@ -1,0 +1,36 @@
+<div id="app">
+  <main>
+    <div data-testid="MessageListContainer">
+      <div role="group">
+        <div role="feed">
+          <div data-testid="m365-chat-llm-web-ui-chat-message" data-message-index="0">
+            <div data-testid="chatQuestion">
+              <div role="article">
+                <div data-testid="chatOutput">A synthetic question.</div>
+              </div>
+            </div>
+            <div data-testid="copilot-message-div">
+              <div data-testid="copilot-message-reply-div">
+                <div role="article">
+                  <div data-testid="loading-message">
+                    <div data-testid="markdown-reply"><p>A synthetic reply mentioning [PERSON_1].</p></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- composer -->
+    <div>
+      <span
+        id="m365-chat-editor-target-element"
+        role="textbox"
+        contenteditable="true"
+        aria-label="Nachricht an Copilot senden"
+        data-lexical-editor="true"><p><br></p></span>
+      <button aria-label="Senden">Senden</button>
+    </div>
+  </main>
+</div>

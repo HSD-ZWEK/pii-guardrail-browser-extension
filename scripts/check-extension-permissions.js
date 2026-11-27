@@ -7,6 +7,7 @@ const SUPPORTED_HOST_PERMISSIONS = [
   'https://claude.ai/*',
   'https://gemini.google.com/*',
   'https://chat.kiconnect.nrw/*',
+  'https://copilot.cloud.microsoft/*',
 ];
 
 const REQUIRED_PERMISSIONS = ['storage', 'offscreen', 'tabs'];

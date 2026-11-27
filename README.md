@@ -35,6 +35,8 @@ Developed at the [German Research Center for Artificial Intelligence (DFKI)](htt
 - ChatGPT (`chat.openai.com`, `chatgpt.com`)
 - Claude (`claude.ai`)
 - Gemini (`gemini.google.com`)
+- KI:connect.nrw (`chat.kiconnect.nrw`), the chat service of universities in North Rhine-Westphalia
+- Microsoft 365 Copilot Chat (`copilot.cloud.microsoft`)
 
 Generic or custom sites are not supported in this beta.
 

@@ -6,6 +6,7 @@ The project follows public beta release notes for `0.x` versions.
 
 ## [Unreleased]
 
+- New supported chat apps: **KI:connect.nrw** (`chat.kiconnect.nrw`), the chat service used by universities in North Rhine-Westphalia, and **Microsoft 365 Copilot Chat** (`copilot.cloud.microsoft`). Pastes into their message boxes are reviewed, and replies get the reveal banner, as on the other supported sites.
 - New category **Health** (`HEALTH`) with its own group, on by default. Health data found by Local AI, such as a diagnosis in a sick note, used to be filed under Miscellaneous in the Low-signal group, which is off by default, so it was not replaced unless you had switched that group on. Existing installs get the new group switched on with the update; your other group settings stay as they are.
 - New category **Student ID** (`STUDENT_ID`) for German *Matrikelnummern*, in the Identity group. A six- or seven-digit number is detected when a cue word such as "Matrikelnummer", "Matr.-Nr." or "Student ID" stands right before it, in a list after such a cue, or in a table column headed by one. That covers grade lists pasted from a spreadsheet or an LMS export. Numbers without a cue are left alone, so points, order numbers and phone extensions are not flagged.
 

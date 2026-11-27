@@ -8,6 +8,7 @@ export const DEFAULT_CURATED_URLS = [
   'https://claude.ai',
   'https://gemini.google.com',
   'https://chat.kiconnect.nrw',
+  'https://copilot.cloud.microsoft',
 ];
 
 /** Minimum text length to trigger PII analysis on paste. */

@@ -42,3 +42,4 @@ Record the capture date and the client build below when refreshing.
 | `claude.html` | claude.ai | not yet captured | — |
 | `gemini.html` | gemini.google.com | not yet captured | — |
 | `kiconnect.html` | chat.kiconnect.nrw | 2026-11-23, structure read from a signed-in page | Vue, textarea composer, `<article>` turns |
+| `copilot.html` | copilot.cloud.microsoft | 2026-11-27, structure read from a signed-in page | Lexical editor, `data-testid` hooks per turn |

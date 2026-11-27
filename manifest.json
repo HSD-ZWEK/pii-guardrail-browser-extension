@@ -13,7 +13,8 @@
     "https://chatgpt.com/*",
     "https://claude.ai/*",
     "https://gemini.google.com/*",
-    "https://chat.kiconnect.nrw/*"
+    "https://chat.kiconnect.nrw/*",
+    "https://copilot.cloud.microsoft/*"
   ],
   "background": {
     "service_worker": "background/service-worker.js",
@@ -26,7 +27,8 @@
         "https://chatgpt.com/*",
         "https://claude.ai/*",
         "https://gemini.google.com/*",
-    "https://chat.kiconnect.nrw/*"
+    "https://chat.kiconnect.nrw/*",
+    "https://copilot.cloud.microsoft/*"
       ],
       "js": [
         "content/content-script.js"
@@ -39,7 +41,8 @@
         "https://chatgpt.com/*",
         "https://claude.ai/*",
         "https://gemini.google.com/*",
-    "https://chat.kiconnect.nrw/*"
+    "https://chat.kiconnect.nrw/*",
+    "https://copilot.cloud.microsoft/*"
       ],
       "js": [
         "content/clipboard-interceptor-page.js"
@@ -72,7 +75,8 @@
         "https://chatgpt.com/*",
         "https://claude.ai/*",
         "https://gemini.google.com/*",
-    "https://chat.kiconnect.nrw/*"
+    "https://chat.kiconnect.nrw/*",
+    "https://copilot.cloud.microsoft/*"
       ]
     }
   ],
